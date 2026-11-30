@@ -1,0 +1,422 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Laboratório de Estruturas | SIGAE WEB</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="topo">
+        <div class="logo">
+            <span class="logo-icone">🚑</span>
+
+            <div>
+                <h1>SIGAE WEB</h1>
+                <p>Laboratório de Estruturas de Dados</p>
+            </div>
+        </div>
+
+        <a href="../index.html" class="voltar">
+            ← Voltar ao sistema
+        </a>
+    </header>
+
+
+    <main class="container">
+
+        <!-- APRESENTAÇÃO -->
+
+        <section class="apresentacao">
+
+            <span class="etiqueta">
+                LABORATÓRIO INTERATIVO
+            </span>
+
+            <h2>
+                Entenda como os dados trabalham por trás do SIGAE WEB.
+            </h2>
+
+            <p>
+                Aqui você pode testar as estruturas utilizadas no sistema,
+                acompanhar as mudanças e entender cada operação passo a passo.
+            </p>
+
+        </section>
+
+
+        <!-- RESUMO DAS ESTRUTURAS -->
+
+        <section class="indicadores">
+
+            <article class="indicador">
+                <span>01</span>
+
+                <h3>Tabela Hash</h3>
+
+                <p>
+                    Localização de pacientes pelo identificador.
+                </p>
+
+                <a href="#hash">
+                    Explorar estrutura ↓
+                </a>
+            </article>
+
+
+            <article class="indicador">
+                <span>02</span>
+
+                <h3>Heap Binária</h3>
+
+                <p>
+                    Organização dos pacientes por prioridade.
+                </p>
+
+                <a href="#heap">
+                    Explorar estrutura ↓
+                </a>
+            </article>
+
+        </section>
+
+
+        <!-- TABELA HASH -->
+
+        <section class="laboratorio" id="hash">
+
+            <div class="titulo-secao">
+
+                <span>ESTRUTURA 01</span>
+
+                <h2>Tabela Hash</h2>
+
+                <p>
+                    Veja como o sistema encontra um paciente através do seu ID.
+                </p>
+
+            </div>
+
+
+            <div class="painel">
+
+                <div class="explicacao">
+
+                    <h3>O que é uma Tabela Hash?</h3>
+
+                    <p>
+                        É uma estrutura que utiliza uma função matemática
+                        para transformar uma chave, como o ID do paciente,
+                        em uma posição dentro de uma tabela.
+                    </p>
+
+                    <p>
+                        Dessa forma, o sistema consegue localizar registros
+                        sem precisar percorrer todos os pacientes.
+                    </p>
+
+                    <div class="dica">
+                        <strong>Experimente:</strong>
+                        digite um ID e veja como a busca acontece.
+                    </div>
+
+                </div>
+
+
+                <div class="demonstracao">
+
+                    <h3>Teste a busca</h3>
+
+                    <label for="hashId">
+                        ID do paciente
+                    </label>
+
+                    <input
+                        type="number"
+                        id="hashId"
+                        placeholder="Digite um ID"
+                    >
+
+                    <button id="buscarHash">
+                        🔎 Buscar paciente
+                    </button>
+
+                    <button id="mostrarTabelaHash" class="secundario">
+                        Visualizar tabela
+                    </button>
+
+                    <div
+                        id="resultadoHash"
+                        class="resultado"
+                        aria-live="polite"
+                    >
+                        Aguardando uma operação.
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- EXPLICAÇÃO DA OPERAÇÃO -->
+
+            <div class="explicacao-operacao">
+
+                <h3>📘 Entenda o que aconteceu</h3>
+
+                <div
+                    id="explicacaoHash"
+                    class="mensagem-explicativa"
+                    aria-live="polite"
+                >
+                    <p>
+                        Quando você realizar uma busca, a explicação
+                        aparecerá aqui, mostrando como a função Hash
+                        calcula a posição e como o paciente é localizado.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- VISUALIZAÇÃO DA HASH -->
+
+            <div class="area-visualizacao">
+
+                <h3>Visualização da Tabela Hash</h3>
+
+                <p>
+                    Acompanhe as posições e os registros armazenados.
+                </p>
+
+                <div id="visualHash" class="visualizacao">
+
+                    A tabela será apresentada aqui.
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- HEAP BINÁRIA -->
+
+        <section class="laboratorio" id="heap">
+
+            <div class="titulo-secao">
+
+                <span>ESTRUTURA 02</span>
+
+                <h2>Heap Binária</h2>
+
+                <p>
+                    Veja como os pacientes são organizados de acordo
+                    com o nível de risco e a ordem de chegada.
+                </p>
+
+            </div>
+
+
+            <div class="painel">
+
+                <div class="explicacao">
+
+                    <h3>O que é uma Heap Binária?</h3>
+
+                    <p>
+                        É uma estrutura de árvore que mantém o elemento
+                        prioritário na primeira posição.
+                    </p>
+
+                    <p>
+                        No SIGAE WEB, o paciente com menor número de risco
+                        tem prioridade. Em caso de empate, vale a chegada
+                        mais antiga e depois o menor ID.
+                    </p>
+
+                    <div class="dica">
+                        <strong>Experimente:</strong>
+                        adicione pacientes com riscos diferentes e observe
+                        a organização automática.
+                    </div>
+
+                </div>
+
+
+                <div class="demonstracao">
+
+                    <h3>Adicionar paciente à fila</h3>
+
+                    <label for="nomePaciente">
+                        Nome do paciente
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nomePaciente"
+                        placeholder="Ex: João"
+                    >
+
+                    <label for="riscoPaciente">
+                        Classificação de risco
+                    </label>
+
+                    <select id="riscoPaciente">
+
+                        <option value="1">
+                            1 - Emergência
+                        </option>
+
+                        <option value="2">
+                            2 - Muito urgente
+                        </option>
+
+                        <option value="3" selected>
+                            3 - Urgente
+                        </option>
+
+                        <option value="4">
+                            4 - Pouco urgente
+                        </option>
+
+                        <option value="5">
+                            5 - Não urgente
+                        </option>
+
+                    </select>
+
+
+                    <button id="adicionarHeap">
+                        ➕ Adicionar à fila
+                    </button>
+
+                    <button id="proximoHeap" class="secundario">
+                        📢 Chamar próximo
+                    </button>
+
+                    <button id="limparHeap" class="secundario">
+                        Limpar demonstração
+                    </button>
+
+
+                    <div
+                        id="resultadoHeap"
+                        class="resultado"
+                        aria-live="polite"
+                    >
+                        Nenhum paciente adicionado.
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- EXPLICAÇÃO DA HEAP -->
+
+            <div class="explicacao-operacao">
+
+                <h3>📘 Entenda o que aconteceu</h3>
+
+                <div
+                    id="explicacaoHeap"
+                    class="mensagem-explicativa"
+                    aria-live="polite"
+                >
+                    <p>
+                        Cada operação realizada na fila será explicada aqui.
+                        Você poderá entender por que um paciente mudou
+                        de posição e por que outro ficou na frente.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- VISUALIZAÇÃO DA HEAP -->
+
+            <div class="area-visualizacao">
+
+                <h3>Visualização da fila prioritária</h3>
+
+                <p>
+                    Acompanhe os pacientes e a posição de cada um na Heap.
+                </p>
+
+                <div id="visualHeap" class="visualizacao">
+
+                    A fila será apresentada aqui.
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- COMPARAÇÃO -->
+
+        <section class="comparacao">
+
+            <span>RESUMO</span>
+
+            <h2>Por que usamos essas estruturas?</h2>
+
+            <div class="comparacao-grid">
+
+                <article>
+                    <h3>Tabela Hash</h3>
+
+                    <p>
+                        Foi escolhida para localizar pacientes pelo ID
+                        de forma eficiente.
+                    </p>
+                </article>
+
+
+                <article>
+                    <h3>Heap Binária</h3>
+
+                    <p>
+                        Foi escolhida para manter o paciente prioritário
+                        pronto para ser chamado.
+                    </p>
+                </article>
+
+            </div>
+
+            <p class="observacao">
+                As demonstrações deste laboratório são independentes
+                dos dados reais do sistema principal.
+            </p>
+
+        </section>
+
+
+        <!-- RODAPÉ -->
+
+        <footer>
+
+            <p>
+                SIGAE WEB — Laboratório de Estruturas de Dados
+            </p>
+
+            <p>
+                Engenharia de Software | Projeto acadêmico
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
