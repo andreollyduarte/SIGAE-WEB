@@ -1,13 +1,20 @@
 # SIGAE WEB
 ### Sistema Inteligente de Gerenciamento de Atendimentos de Emergência
 
-<p align="center">
-  Sistema web acadêmico para gerenciamento de pacientes, classificação de risco, organização de filas de atendimento e distribuição de médicos.
-</p>
+---
+
+## 1. Identificação acadêmica
+
+**Aluno:** Andreolly de Paulo Duarte  
+**Matrícula:** 202515551  
+**Instituição:** Universidade de Vassouras – Campus Maricá  
+**Curso:** Engenharia de Software  
+**Disciplina:** Estrutura de Dados  
+**Professor:** Márcio Garrido
 
 ---
 
-## 1. Sobre o projeto
+## 2. Sobre o projeto
 
 O **SIGAE WEB** é um sistema desenvolvido com o objetivo de organizar e facilitar o gerenciamento de atendimentos em unidades de emergência.
 
@@ -17,7 +24,7 @@ O sistema utiliza estruturas de dados implementadas em JavaScript para organizar
 
 O projeto foi desenvolvido como atividade acadêmica da disciplina de Estrutura de Dados, aplicando na prática conceitos estudados durante o curso.
 
-## 2. Objetivos
+## 3. Objetivos
 
 - Organizar os pacientes de acordo com a classificação de risco.
 - Respeitar a ordem de chegada em casos de prioridades iguais.
@@ -27,7 +34,7 @@ O projeto foi desenvolvido como atividade acadêmica da disciplina de Estrutura 
 - Registrar as movimentações realizadas no sistema.
 - Aplicar estruturas de dados na resolução de um problema prático.
 
-## 3. Tecnologias utilizadas
+## 4. Tecnologias utilizadas
 
 | Tecnologia | Aplicação |
 |---|---|
@@ -36,13 +43,13 @@ O projeto foi desenvolvido como atividade acadêmica da disciplina de Estrutura 
 | JavaScript | Regras de negócio e funcionalidades |
 | LocalStorage | Armazenamento local dos dados |
 | GitHub | Versionamento e hospedagem do projeto |
-| GitHub Pages | Publicação da aplicação web |
+| GitHub Pages | Publicação das aplicações web |
 
-## 4. Estruturas de dados implementadas
+## 5. Estruturas de dados implementadas
 
 O desenvolvimento utiliza duas estruturas principais, implementadas pela própria equipe em JavaScript, sem depender de bibliotecas prontas para essas operações.
 
-### 4.1. Tabela Hash
+### 5.1. Tabela Hash
 
 A Tabela Hash é utilizada para armazenar e localizar pacientes por meio de seus identificadores.
 
@@ -55,7 +62,7 @@ Sua implementação utiliza:
 
 A busca apresenta custo esperado de **O(1)**, podendo chegar a **O(n)** no pior caso, dependendo da ocorrência de colisões.
 
-### 4.2. Heap Binária
+### 5.2. Heap Binária
 
 A Heap Binária mínima é utilizada para organizar a fila de prioridade dos pacientes.
 
@@ -74,7 +81,7 @@ Principais operações:
 
 A inserção e a remoção do paciente prioritário possuem custo **O(log n)**. A consulta ao primeiro elemento possui custo **O(1)**.
 
-## 5. Regras de funcionamento
+## 6. Regras de funcionamento
 
 ### Classificação de risco
 
@@ -100,7 +107,7 @@ A seleção percorre a lista de médicos disponíveis, com custo **O(m)**, sendo
 
 Um médico ocupado não recebe outro paciente até que seu atendimento seja finalizado ou cancelado.
 
-## 6. Funcionalidades
+## 7. Funcionalidades
 
 O sistema apresenta as seguintes funcionalidades:
 
@@ -122,7 +129,25 @@ O sistema apresenta as seguintes funcionalidades:
 - Contagem de consultas concluídas por médico.
 - Painel com indicadores de pacientes e médicos.
 
-## 7. Armazenamento dos dados
+## 8. Laboratório de Estruturas de Dados
+
+Além do sistema principal, o projeto possui um laboratório complementar desenvolvido para demonstrar visualmente o funcionamento das estruturas de dados utilizadas.
+
+O laboratório apresenta demonstrações independentes, permitindo acompanhar operações e compreender como as estruturas organizam e manipulam as informações.
+
+As demonstrações incluem:
+
+- **Tabela Hash:** inserção, busca de pacientes e visualização de colisões.
+- **Heap Binária:** inserção de pacientes, organização por prioridade e chamada do próximo paciente.
+- **Desempate:** demonstração dos critérios de prioridade, horário de chegada e identificador.
+
+O laboratório possui seus próprios dados de demonstração e não altera os registros do sistema principal.
+
+**Acesso ao laboratório:**
+
+https://andreollyduarte.github.io/SIGAE-WEB/laboratorio-estruturas/
+
+## 9. Armazenamento dos dados
 
 O SIGAE WEB utiliza o **LocalStorage** do navegador para armazenar os dados cadastrados.
 
@@ -134,26 +159,31 @@ Dessa forma, os dados podem permanecer disponíveis quando o usuário fecha e ab
 
 **Observação:** o projeto utiliza armazenamento local e não possui, nesta versão, um banco de dados em servidor. Os dados não são compartilhados automaticamente entre diferentes dispositivos ou navegadores.
 
-## 8. Como executar o projeto
+## 10. Como executar o projeto
 
 ### Acesso pela internet
 
-A aplicação está publicada pelo GitHub Pages:
+O sistema principal está publicado pelo GitHub Pages:
 
-**https://andreollyduarte.github.io/SIGAE-WEB/**
+https://andreollyduarte.github.io/SIGAE-WEB/
 
-Basta acessar o endereço pelo navegador.
+O laboratório complementar pode ser acessado pelo endereço:
+
+https://andreollyduarte.github.io/SIGAE-WEB/laboratorio-estruturas/
+
+Basta acessar os endereços pelo navegador.
 
 ### Execução local
 
 1. Baixe ou clone o repositório.
 2. Extraia a pasta do projeto, caso tenha baixado o arquivo ZIP.
-3. Localize o arquivo `index.html`.
-4. Abra o arquivo em um navegador atualizado.
+3. Localize o arquivo `index.html` na raiz para abrir o sistema principal.
+4. Para acessar o laboratório, entre na pasta `laboratorio-estruturas` e abra seu arquivo `index.html`.
+5. Utilize um navegador atualizado.
 
 Não é necessário instalar dependências ou configurar um servidor para a execução local desta versão.
 
-## 9. Organização dos arquivos
+## 11. Organização dos arquivos
 
 ```text
 SIGAE-WEB/
@@ -161,18 +191,24 @@ SIGAE-WEB/
 ├── index.html
 ├── style.css
 ├── script.js
-├── README.md
 │
+├── laboratorio-estruturas/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
+├── README.md
 └── Documentacao_SIGAE_WEB_Andreolly_Duarte.pdf
 ```
 
-- **index.html:** estrutura da aplicação.
-- **style.css:** estilos e organização visual.
-- **script.js:** estruturas de dados, regras de negócio e funcionalidades.
+- **index.html:** estrutura da aplicação principal.
+- **style.css:** estilos da aplicação principal.
+- **script.js:** estruturas de dados, regras de negócio e funcionalidades do sistema.
+- **laboratorio-estruturas/:** arquivos da página complementar de demonstração.
 - **README.md:** apresentação e instruções do projeto.
 - **Documentação em PDF:** material acadêmico complementar.
 
-## 10. Análise de complexidade
+## 12. Análise de complexidade
 
 | Operação | Complexidade |
 |---|---|
@@ -192,9 +228,9 @@ Onde:
 
 Os custos apresentados consideram as operações das estruturas e dos algoritmos implementados.
 
-## 11. Testes e validação
+## 13. Testes e validação
 
-A validação do projeto deve considerar cenários como:
+A validação do projeto considera cenários como:
 
 - Cadastro de pacientes com diferentes classificações de risco.
 - Pacientes com o mesmo nível de prioridade.
@@ -207,30 +243,25 @@ A validação do projeto deve considerar cenários como:
 - Conclusão de atendimento e atualização da contagem do médico.
 - Persistência dos dados após atualizar a página.
 
-Os resultados e as evidências dos testes devem ser apresentados na documentação acadêmica complementar, conforme a execução e validação de cada cenário.
+O laboratório complementar também permite demonstrar visualmente as operações da Tabela Hash e da Heap Binária. Os cenários de funcionamento podem ser apresentados diretamente nas aplicações durante a demonstração do projeto.
 
-## 12. Publicação
+## 14. Publicação
 
 O projeto utiliza o GitHub para armazenamento e controle de versões do código-fonte.
 
-A aplicação foi publicada por meio do GitHub Pages, permitindo o acesso ao sistema diretamente pelo navegador.
+As aplicações foram publicadas por meio do GitHub Pages, permitindo o acesso diretamente pelo navegador.
 
-**Repositório:**  
+**Repositório:**
+
 https://github.com/andreollyduarte/SIGAE-WEB
 
-**Aplicação publicada:**  
+**Sistema principal:**
+
 https://andreollyduarte.github.io/SIGAE-WEB/
 
----
+**Laboratório de Estruturas de Dados:**
 
-## 13. Identificação acadêmica
-
-**Aluno:** Andreolly de Paulo Duarte  
-**Matrícula:** 202515551  
-**Instituição:** Universidade de Vassouras – Campus Maricá  
-**Curso:** Engenharia de Software  
-**Disciplina:** Estrutura de Dados  
-**Professor:** Márcio Garrido
+https://andreollyduarte.github.io/SIGAE-WEB/laboratorio-estruturas/
 
 ---
 
